@@ -165,7 +165,7 @@ Built using:
 
 ## 👨‍💻 Author
 
-**HrushiKesh Peddi**
+**Vadla Vishnu Vardhan**
 Undergraduate Student
 FinTech & Quant Finance Enthusiast
 
